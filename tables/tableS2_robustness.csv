@@ -1,0 +1,8 @@
+check,count,25%,50%,75%,min,max,"same side of 1,500 min"
+"A1. Random-effects ICC, all appearances",37.0,1.34,1.48,1.79,1.14,666.71,0.89
+"A2. Random-effects ICC, appearances >= 45 min",42.0,1.05,1.09,1.14,0.99,1.82,0.98
+B. Spearman correlation,47.0,1.04,1.15,1.25,0.46,1.83,0.91
+C. Cameos < 15 min removed,47.0,0.99,1.0,1.01,0.89,1.11,1.0
+D. Chronological split,47.0,0.97,1.04,1.09,0.65,3.96,0.98
+E1. 2014/15 to 2018/19,47.0,0.87,0.98,1.18,0.56,3.82,0.96
+E2. 2019/20 to 2023/24,47.0,0.96,1.07,1.17,0.69,2.62,0.91
